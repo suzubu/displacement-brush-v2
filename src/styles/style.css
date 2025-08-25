@@ -1,0 +1,84 @@
+@import url("https://fonts.googleapis.com/css2?family=Tiny5&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body,
+html {
+  height: 100%;
+  overflow: hidden;
+  background: black; /* fallback behind WebGL */
+}
+
+canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  scale: 1.15;
+  z-index: 0;
+  pointer-events: none;
+  mix-blend-mode: exclusion;
+}
+
+.hero {
+  position: relative;
+  z-index: 1;
+  color: white;
+  font-family: sans-serif;
+  padding: 2rem;
+  font-family: "Courier New", Courier, monospace;
+}
+
+a {
+  color: white;
+}
+
+nav {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 1em;
+  display: flex;
+  /* background: greenyellow; */
+}
+
+.nav-col {
+  flex: 1;
+  display: flex;
+}
+
+.nav-items {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.nav-col:nth-child(2) .nav-items:last-child p {
+  text-align: right;
+}
+
+.enter {
+  height: 100vh;
+  width: 100vw;
+}
+
+.intro_enter {
+  color: white;
+  font-family: "Tiny5";
+  letter-spacing: 5px;
+  font-size: 3em;
+  position: fixed;
+  bottom: 3%;
+  width: 100%;
+  text-align: center;
+}
+
+.intro_enter a {
+  text-decoration: none;
+}
