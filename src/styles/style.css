@@ -1,5 +1,7 @@
-@import url("https://fonts.googleapis.com/css2?family=Tiny5&display=swap");
-
+@font-face {
+  font-family: "term-gro";
+  src: url("/font/terminal-grotesque.woff2");
+}
 * {
   margin: 0;
   padding: 0;
@@ -10,7 +12,6 @@ body,
 html {
   height: 100%;
   overflow: hidden;
-  background: black; /* fallback behind WebGL */
 }
 
 canvas {
@@ -28,14 +29,14 @@ canvas {
 .hero {
   position: relative;
   z-index: 1;
-  color: white;
+  color: black;
   font-family: sans-serif;
   padding: 2rem;
   font-family: "Courier New", Courier, monospace;
 }
 
-a {
-  color: white;
+a:visited {
+  color: black;
 }
 
 nav {
@@ -45,7 +46,6 @@ nav {
   width: 100%;
   padding: 1em;
   display: flex;
-  /* background: greenyellow; */
 }
 
 .nav-col {
@@ -68,15 +68,20 @@ nav {
   width: 100vw;
 }
 
-.intro_enter {
-  color: white;
-  font-family: "Tiny5";
+.intro_enter a {
+  font-family: "term-gro";
   letter-spacing: 5px;
   font-size: 3em;
   position: fixed;
   bottom: 3%;
   width: 100%;
   text-align: center;
+  color: gray;
+  transition: 0.3s;
+}
+
+.intro_enter a:hover {
+  color: black;
 }
 
 .intro_enter a {

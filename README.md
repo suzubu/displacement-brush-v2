@@ -6,7 +6,7 @@
 
 ## 🖼 Preview
 
-![App Preview](media/brush-preview.gif)
+![App Preview](media/brush-preview-previous.gif)
 
 
 ---
